@@ -1,5 +1,14 @@
 [
     {
+        "title": "How many dimensions do networks need? A minimum description length approach",
+        "authors": "A. Lizotte, J.-G. Young, and A. Allard",
+        "year": 2026,
+        "date": "2026-11-26",
+        "type": "preprint",
+        "preprintURL": "https://arxiv.org/abs/2611.36674",
+        "software": "https://github.com/dynamicalab/tharp"
+    },
+    {
         "title": "Exact Bayesian layers via characteristic functions",
         "authors": "W. H. W. Thompson, G. St-Onge, L. Hébert-Dufresne, and J.-G. Young",
         "year": 2026,
